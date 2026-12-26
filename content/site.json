@@ -1,0 +1,240 @@
+{
+  "brand": "Echosystm",
+  "tagline": "Make things. Solve things.",
+  "navigation": [
+    {
+      "label": "Creators",
+      "href": "#creators"
+    },
+    {
+      "label": "Businesses",
+      "href": "#business"
+    },
+    {
+      "label": "Work",
+      "href": "#work"
+    },
+    {
+      "label": "Propose",
+      "href": "#propose"
+    }
+  ],
+  "hero": {
+    "eyebrow": "A little spark. A lot of possibility.",
+    "title": "Got an idea?",
+    "highlight": "Let's make it move.",
+    "description": "Echosystm helps people make videos, and helps businesses solve problems creatively. Pick your door.",
+    "creatorTitle": "I want to create",
+    "creatorText": "A half idea is a great place to start.",
+    "businessTitle": "I run a business",
+    "businessText": "A fresh perspective on what's next."
+  },
+  "about": {
+    "label": "THIS IS ECHOSYSTM",
+    "text": "Good things happen when ideas find their people.",
+    "description": "A place for curious creators and ambitious businesses. We bring people, ideas and a little creative chaos together to make something worth paying attention to."
+  },
+  "creators": {
+    "eyebrow": "01 / FOR THE CREATORS",
+    "title": "Camera shy? Same.",
+    "highlight": "Start anyway.",
+    "description": "A community for anyone who wants to make videos. Bring the half idea. We'll help with the other half.",
+    "cards": [
+      {
+        "title": "Stuck?",
+        "text": "Talk it out with people who also stare at blank screens."
+      },
+      {
+        "title": "Made something?",
+        "text": "Show it. Get honest, friendly feedback."
+      },
+      {
+        "title": "Not started?",
+        "text": "Perfect. Everyone's first video is a little weird."
+      }
+    ],
+    "joinLabel": "Find your people",
+    "ideaTitle": "No idea what to film today?",
+    "ideaDescription": "A small nudge for your next big thing.",
+    "ideaButton": "Give me an idea",
+    "ideas": [
+      "Tell the story behind an everyday object you can't live without.",
+      "Show a 30-second before and after of something you made.",
+      "Teach one tiny thing you wish you had learned sooner.",
+      "Film your day using only five close-up shots.",
+      "Share an unpopular opinion about your creative process.",
+      "Turn a conversation you overheard into a tiny film."
+    ]
+  },
+  "business": {
+    "eyebrow": "02 / FOR THE BUSINESSES",
+    "title": "Bring us",
+    "highlight": "the problem.",
+    "description": "You don't need to know what kind of video or campaign you want. Tell us what's stuck.",
+    "services": [
+      {
+        "title": "Content creation",
+        "text": "Videos and posts people actually want to watch.",
+        "tag": "MAKE THEM STOP"
+      },
+      {
+        "title": "Personal branding videos",
+        "text": "You, on camera, sounding like yourself.",
+        "tag": "BE YOURSELF, LOUDER"
+      },
+      {
+        "title": "Social media ads",
+        "text": "Ads that earn a second look before the scroll.",
+        "tag": "BREAK THE SCROLL"
+      },
+      {
+        "title": "Concept ideation",
+        "text": "For when you have a goal and no idea yet.",
+        "tag": "FIND THE SPARK"
+      },
+      {
+        "title": "Something else",
+        "text": "If it needs creative thinking, ask us.",
+        "tag": "LET'S FIGURE IT OUT"
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "A LITTLE OF WHAT WE DO",
+    "title": "Ideas out",
+    "highlight": "in the wild.",
+    "description": "A preview of the possibilities. Real projects are coming soon.",
+    "projects": [
+      {
+        "title": "A different perspective",
+        "type": "Brand film",
+        "style": "film",
+        "word": "SEE IT\nDIFFERENTLY."
+      },
+      {
+        "title": "Made to be remembered",
+        "type": "Creative direction",
+        "style": "brand",
+        "word": "Make\nsome noise."
+      },
+      {
+        "title": "Your story. Your voice.",
+        "type": "Personal branding",
+        "style": "story",
+        "word": "Unapologetically\nyou."
+      }
+    ]
+  },
+  "proposal": {
+    "eyebrow": "03 / PROPOSE",
+    "title": "Your ambition.",
+    "highlight": "Our next obsession.",
+    "description": "For premium clients, a proposal built around one thing: you. Your problem, our plan, and a clear path from here to what's next.",
+    "button": "Request a proposal",
+    "sampleLabel": "SAMPLE PROPOSAL / NOT A REAL CLIENT",
+    "sampleTitle": "Something great starts here.",
+    "steps": [
+      {
+        "title": "Your challenge",
+        "text": "What you told us, in your words."
+      },
+      {
+        "title": "Our idea",
+        "text": "The creative direction and why it fits."
+      },
+      {
+        "title": "Work like this",
+        "text": "Two or three related projects."
+      },
+      {
+        "title": "What you get",
+        "text": "A clear list of deliverables."
+      },
+      {
+        "title": "Timeline",
+        "text": "Start, drafts and final delivery."
+      },
+      {
+        "title": "Investment",
+        "text": "Price and payment terms. No surprises."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "GOOD THINGS START WITH A HELLO",
+    "title": "What's on",
+    "highlight": "your mind?",
+    "description": "A wild idea, a tricky problem, or just a hello. We're listening.",
+    "nameLabel": "Your name",
+    "namePlaceholder": "What should we call you?",
+    "intentLabel": "I'm here to",
+    "intents": [
+      "Create something",
+      "Solve a business problem",
+      "Request a proposal",
+      "Just say hello"
+    ],
+    "messageLabel": "Tell us a little more",
+    "messagePlaceholder": "The half idea is welcome here...",
+    "button": "Copy my message",
+    "note": "Copy your message and send it to us. Contact details are coming soon.",
+    "success": "Message copied. Ready to send when contact details are available.",
+    "fallback": "Copy the message below manually.",
+    "details": "Echosystm contact details will be added here."
+  },
+  "marquee": [
+    "BIG IDEAS",
+    "HUMAN STORIES",
+    "FRESH THINKING",
+    "A LITTLE CHAOS"
+  ],
+  "footer": {
+    "line": "Make things, solve things.",
+    "copyright": "Echosystm. All rights reserved.",
+    "back": "Back to top"
+  },
+  "visuals": {
+    "atlas": "/images/creator-campaigns.png",
+    "creatorAlt": "Echosystm creator directing in a warm studio",
+    "hero": [
+      {
+        "label": "ECHOSYSTM ORIGINALS",
+        "title": "Your story.\nA new perspective.",
+        "footer": "CREATE SOMETHING REAL",
+        "position": "0% 0%"
+      },
+      {
+        "label": "THE CREATIVE CLUB",
+        "title": "Less overthinking.\nMore making.",
+        "footer": "BRING THE HALF IDEA",
+        "position": "100% 0%"
+      },
+      {
+        "label": "PERSONAL BRANDING",
+        "title": "Unapologetically\nyou.",
+        "footer": "YOUR VOICE. AMPLIFIED.",
+        "position": "0% 100%"
+      },
+      {
+        "label": "BEHIND THE IDEAS",
+        "title": "A little spark.\nA lot of possibility.",
+        "footer": "FROM IDEA TO ACTION",
+        "position": "100% 100%"
+      }
+    ],
+    "projects": [
+      {
+        "alt": "Cinematic creator portrait with a cinema camera",
+        "position": "0% 0%"
+      },
+      {
+        "alt": "Creator campaign portrait with electric blue lighting",
+        "position": "0% 100%"
+      },
+      {
+        "alt": "Candid creator working at an editing desk",
+        "position": "100% 100%"
+      }
+    ]
+  }
+}

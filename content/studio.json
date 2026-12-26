@@ -1,0 +1,1548 @@
+{
+  "director": [
+    {
+      "file": "/images/director-stories.png",
+      "position": "0% 0%",
+      "alt": "The director working behind a cinema camera on a commercial set"
+    },
+    {
+      "file": "/images/director-stories.png",
+      "position": "100% 0%",
+      "alt": "The writer developing a script at a desk"
+    },
+    {
+      "file": "/images/director-stories.png",
+      "position": "0% 100%",
+      "alt": "The director filming an amber perfume bottle"
+    },
+    {
+      "file": "/images/director-stories.png",
+      "position": "100% 100%",
+      "alt": "The filmmaker on location at dusk"
+    }
+  ],
+  "campaign": [
+    {
+      "file": "/images/portfolio-campaigns.png",
+      "position": "0% 0%",
+      "alt": "Amber perfume bottle in sculptural light"
+    },
+    {
+      "file": "/images/portfolio-campaigns.png",
+      "position": "100% 0%",
+      "alt": "Ivory coffee mug in warm morning light"
+    },
+    {
+      "file": "/images/portfolio-campaigns.png",
+      "position": "0% 100%",
+      "alt": "A traveller standing on a dune at dusk"
+    },
+    {
+      "file": "/images/portfolio-campaigns.png",
+      "position": "100% 100%",
+      "alt": "Chrome headphones on a cobalt studio set"
+    },
+    {
+      "file": "/images/creator-campaigns.png",
+      "position": "0% 100%",
+      "alt": "A confident creator in an electric blue portrait"
+    }
+  ],
+  "services": [
+    {
+      "slug": "brand-films",
+      "path": "solutions/brand-films",
+      "title": "Brand films",
+      "headline": "A feeling worth remembering.",
+      "summary": "Films that turn what a brand stands for into something people can feel.",
+      "intro": "A brand has a story, but a list of features rarely tells it. We find the human tension behind your offer and build a film around that moment.",
+      "deliverables": [
+        "Brand discovery and audience insight",
+        "Creative treatment and visual references",
+        "Script, storyboard and shot list",
+        "Direction, production and final edit"
+      ],
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "0% 0%",
+        "alt": "The director working behind a cinema camera on a commercial set"
+      },
+      "category": "Core discipline",
+      "challenges": [
+        "The message is clear internally, but not on camera.",
+        "The content looks different from one post to the next.",
+        "There is an objective, but no practical creative route."
+      ],
+      "process": [
+        {
+          "title": "Listen",
+          "text": "Understand the audience, the problem and what success should mean for this brief."
+        },
+        {
+          "title": "Shape",
+          "text": "Agree the creative route, scope, production plan and review checkpoints."
+        },
+        {
+          "title": "Make",
+          "text": "Bring the concept to life through writing, direction, filming and editing."
+        },
+        {
+          "title": "Refine",
+          "text": "Review against the brief, polish the details and prepare the agreed formats."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we start without a finished brief?",
+          "answer": "Yes. Share the problem, audience and any practical constraints. The first conversation helps shape a useful brief."
+        },
+        {
+          "question": "What will the project cost?",
+          "answer": "Scope, production needs, usage and deliverables all affect the investment. A written proposal will confirm the price before work begins."
+        },
+        {
+          "question": "How long does it take?",
+          "answer": "The schedule depends on the idea and production requirements. Milestones and review dates are agreed in the proposal."
+        },
+        {
+          "question": "Can you create vertical and horizontal versions?",
+          "answer": "Yes, when those formats are included in the brief. Planning for them before the shoot gives each version a better composition."
+        }
+      ]
+    },
+    {
+      "slug": "personal-branding",
+      "path": "solutions/personal-branding",
+      "title": "Personal branding",
+      "headline": "You, sounding like yourself.",
+      "summary": "Clear, human films for people with something to say.",
+      "intro": "Your point of view is the starting point. We help shape it into stories that feel comfortable on camera without sanding away your personality.",
+      "deliverables": [
+        "Story and voice discovery",
+        "Interview prompts and camera coaching",
+        "A focused filming session",
+        "Hero edit and short-form cutdowns"
+      ],
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "100% 100%",
+        "alt": "The filmmaker on location at dusk"
+      },
+      "category": "Core discipline",
+      "challenges": [
+        "The message is clear internally, but not on camera.",
+        "The content looks different from one post to the next.",
+        "There is an objective, but no practical creative route."
+      ],
+      "process": [
+        {
+          "title": "Listen",
+          "text": "Understand the audience, the problem and what success should mean for this brief."
+        },
+        {
+          "title": "Shape",
+          "text": "Agree the creative route, scope, production plan and review checkpoints."
+        },
+        {
+          "title": "Make",
+          "text": "Bring the concept to life through writing, direction, filming and editing."
+        },
+        {
+          "title": "Refine",
+          "text": "Review against the brief, polish the details and prepare the agreed formats."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we start without a finished brief?",
+          "answer": "Yes. Share the problem, audience and any practical constraints. The first conversation helps shape a useful brief."
+        },
+        {
+          "question": "What will the project cost?",
+          "answer": "Scope, production needs, usage and deliverables all affect the investment. A written proposal will confirm the price before work begins."
+        },
+        {
+          "question": "How long does it take?",
+          "answer": "The schedule depends on the idea and production requirements. Milestones and review dates are agreed in the proposal."
+        },
+        {
+          "question": "Can you create vertical and horizontal versions?",
+          "answer": "Yes, when those formats are included in the brief. Planning for them before the shoot gives each version a better composition."
+        }
+      ]
+    },
+    {
+      "slug": "social-media-ads",
+      "path": "solutions/social-media-ads",
+      "title": "Social media ads",
+      "headline": "Earn the second look.",
+      "summary": "Ideas built for the moment before the scroll.",
+      "intro": "A good social ad gives someone a reason to care quickly. We develop distinct hooks, show the product naturally and make the next step easy to understand.",
+      "deliverables": [
+        "Audience and offer workshop",
+        "Multiple hook and script directions",
+        "Product or creator-led production",
+        "Platform-specific edits and caption files"
+      ],
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "0% 100%",
+        "alt": "The director filming an amber perfume bottle"
+      },
+      "category": "Core discipline",
+      "challenges": [
+        "The message is clear internally, but not on camera.",
+        "The content looks different from one post to the next.",
+        "There is an objective, but no practical creative route."
+      ],
+      "process": [
+        {
+          "title": "Listen",
+          "text": "Understand the audience, the problem and what success should mean for this brief."
+        },
+        {
+          "title": "Shape",
+          "text": "Agree the creative route, scope, production plan and review checkpoints."
+        },
+        {
+          "title": "Make",
+          "text": "Bring the concept to life through writing, direction, filming and editing."
+        },
+        {
+          "title": "Refine",
+          "text": "Review against the brief, polish the details and prepare the agreed formats."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we start without a finished brief?",
+          "answer": "Yes. Share the problem, audience and any practical constraints. The first conversation helps shape a useful brief."
+        },
+        {
+          "question": "What will the project cost?",
+          "answer": "Scope, production needs, usage and deliverables all affect the investment. A written proposal will confirm the price before work begins."
+        },
+        {
+          "question": "How long does it take?",
+          "answer": "The schedule depends on the idea and production requirements. Milestones and review dates are agreed in the proposal."
+        },
+        {
+          "question": "Can you create vertical and horizontal versions?",
+          "answer": "Yes, when those formats are included in the brief. Planning for them before the shoot gives each version a better composition."
+        }
+      ]
+    },
+    {
+      "slug": "creative-direction",
+      "path": "solutions/creative-direction",
+      "title": "Creative direction",
+      "headline": "Make every frame belong.",
+      "summary": "One clear visual idea, carried all the way through.",
+      "intro": "When a campaign has too many competing ideas, its personality disappears. We define a creative direction that connects the story, casting, locations, art direction and edit.",
+      "deliverables": [
+        "Creative territory and moodboards",
+        "Campaign treatment",
+        "Production design and shoot direction",
+        "Edit guidance and delivery review"
+      ],
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "0% 0%",
+        "alt": "The director working behind a cinema camera on a commercial set"
+      },
+      "category": "Core discipline",
+      "challenges": [
+        "The message is clear internally, but not on camera.",
+        "The content looks different from one post to the next.",
+        "There is an objective, but no practical creative route."
+      ],
+      "process": [
+        {
+          "title": "Listen",
+          "text": "Understand the audience, the problem and what success should mean for this brief."
+        },
+        {
+          "title": "Shape",
+          "text": "Agree the creative route, scope, production plan and review checkpoints."
+        },
+        {
+          "title": "Make",
+          "text": "Bring the concept to life through writing, direction, filming and editing."
+        },
+        {
+          "title": "Refine",
+          "text": "Review against the brief, polish the details and prepare the agreed formats."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we start without a finished brief?",
+          "answer": "Yes. Share the problem, audience and any practical constraints. The first conversation helps shape a useful brief."
+        },
+        {
+          "question": "What will the project cost?",
+          "answer": "Scope, production needs, usage and deliverables all affect the investment. A written proposal will confirm the price before work begins."
+        },
+        {
+          "question": "How long does it take?",
+          "answer": "The schedule depends on the idea and production requirements. Milestones and review dates are agreed in the proposal."
+        },
+        {
+          "question": "Can you create vertical and horizontal versions?",
+          "answer": "Yes, when those formats are included in the brief. Planning for them before the shoot gives each version a better composition."
+        }
+      ]
+    },
+    {
+      "slug": "scriptwriting",
+      "path": "solutions/scriptwriting",
+      "title": "Scriptwriting & concepts",
+      "headline": "Find the story first.",
+      "summary": "From the first messy thought to the line that makes it click.",
+      "intro": "Bring the business problem, the half idea or the feeling you cannot quite describe. We turn it into a premise, a structure and dialogue people might actually say.",
+      "deliverables": [
+        "Discovery conversation",
+        "Concept routes and story outline",
+        "Script development and revisions",
+        "Storyboard notes and production handoff"
+      ],
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "100% 0%",
+        "alt": "The writer developing a script at a desk"
+      },
+      "category": "Core discipline",
+      "challenges": [
+        "The message is clear internally, but not on camera.",
+        "The content looks different from one post to the next.",
+        "There is an objective, but no practical creative route."
+      ],
+      "process": [
+        {
+          "title": "Listen",
+          "text": "Understand the audience, the problem and what success should mean for this brief."
+        },
+        {
+          "title": "Shape",
+          "text": "Agree the creative route, scope, production plan and review checkpoints."
+        },
+        {
+          "title": "Make",
+          "text": "Bring the concept to life through writing, direction, filming and editing."
+        },
+        {
+          "title": "Refine",
+          "text": "Review against the brief, polish the details and prepare the agreed formats."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we start without a finished brief?",
+          "answer": "Yes. Share the problem, audience and any practical constraints. The first conversation helps shape a useful brief."
+        },
+        {
+          "question": "What will the project cost?",
+          "answer": "Scope, production needs, usage and deliverables all affect the investment. A written proposal will confirm the price before work begins."
+        },
+        {
+          "question": "How long does it take?",
+          "answer": "The schedule depends on the idea and production requirements. Milestones and review dates are agreed in the proposal."
+        },
+        {
+          "question": "Can you create vertical and horizontal versions?",
+          "answer": "Yes, when those formats are included in the brief. Planning for them before the shoot gives each version a better composition."
+        }
+      ]
+    },
+    {
+      "slug": "creator-workshops",
+      "path": "solutions/creator-workshops",
+      "title": "Creator workshops & collaborations",
+      "headline": "Better together.",
+      "summary": "Space to try, learn and make something with other people.",
+      "intro": "Creative confidence grows through making. Our workshop format brings a focused brief, practical exercises and thoughtful peer feedback into one supportive session.",
+      "deliverables": [
+        "A brief matched to the group",
+        "Practical filming or writing exercises",
+        "Guided feedback and discussion",
+        "A clear next creative step"
+      ],
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "100% 100%",
+        "alt": "The filmmaker on location at dusk"
+      },
+      "category": "Core discipline",
+      "challenges": [
+        "The message is clear internally, but not on camera.",
+        "The content looks different from one post to the next.",
+        "There is an objective, but no practical creative route."
+      ],
+      "process": [
+        {
+          "title": "Listen",
+          "text": "Understand the audience, the problem and what success should mean for this brief."
+        },
+        {
+          "title": "Shape",
+          "text": "Agree the creative route, scope, production plan and review checkpoints."
+        },
+        {
+          "title": "Make",
+          "text": "Bring the concept to life through writing, direction, filming and editing."
+        },
+        {
+          "title": "Refine",
+          "text": "Review against the brief, polish the details and prepare the agreed formats."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we start without a finished brief?",
+          "answer": "Yes. Share the problem, audience and any practical constraints. The first conversation helps shape a useful brief."
+        },
+        {
+          "question": "What will the project cost?",
+          "answer": "Scope, production needs, usage and deliverables all affect the investment. A written proposal will confirm the price before work begins."
+        },
+        {
+          "question": "How long does it take?",
+          "answer": "The schedule depends on the idea and production requirements. Milestones and review dates are agreed in the proposal."
+        },
+        {
+          "question": "Can you create vertical and horizontal versions?",
+          "answer": "Yes, when those formats are included in the brief. Planning for them before the shoot gives each version a better composition."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-film-production",
+      "path": "commercial-film-production",
+      "title": "Commercial film production",
+      "headline": "From brief to final frame.",
+      "summary": "A considered production for a campaign that deserves one.",
+      "intro": "A strong idea needs a practical plan. We bring treatment, pre-production, shoot direction and post-production into one conversation so the final film holds together.",
+      "deliverables": [
+        "Creative treatment and budget scope",
+        "Casting, location and production planning",
+        "Shoot direction and production coordination",
+        "Edit, colour, sound and agreed exports"
+      ],
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "0% 100%",
+        "alt": "The director filming an amber perfume bottle"
+      },
+      "category": "Studio offering",
+      "challenges": [
+        "The message is clear internally, but not on camera.",
+        "The content looks different from one post to the next.",
+        "There is an objective, but no practical creative route."
+      ],
+      "process": [
+        {
+          "title": "Listen",
+          "text": "Understand the audience, the problem and what success should mean for this brief."
+        },
+        {
+          "title": "Shape",
+          "text": "Agree the creative route, scope, production plan and review checkpoints."
+        },
+        {
+          "title": "Make",
+          "text": "Bring the concept to life through writing, direction, filming and editing."
+        },
+        {
+          "title": "Refine",
+          "text": "Review against the brief, polish the details and prepare the agreed formats."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we start without a finished brief?",
+          "answer": "Yes. Share the problem, audience and any practical constraints. The first conversation helps shape a useful brief."
+        },
+        {
+          "question": "What will the project cost?",
+          "answer": "Scope, production needs, usage and deliverables all affect the investment. A written proposal will confirm the price before work begins."
+        },
+        {
+          "question": "How long does it take?",
+          "answer": "The schedule depends on the idea and production requirements. Milestones and review dates are agreed in the proposal."
+        },
+        {
+          "question": "Can you create vertical and horizontal versions?",
+          "answer": "Yes, when those formats are included in the brief. Planning for them before the shoot gives each version a better composition."
+        }
+      ]
+    },
+    {
+      "slug": "content-production-studio",
+      "path": "content-production-studio",
+      "title": "Content production studio",
+      "headline": "One shoot. More possibility.",
+      "summary": "Connected content that keeps a brand recognisable.",
+      "intro": "Content works harder when it is planned together. We develop a repeatable visual language and a filming plan that can support a hero story, cutdowns and useful social moments.",
+      "deliverables": [
+        "Content pillars and shot planning",
+        "Batch filming and photography direction",
+        "Short-form edit package",
+        "Delivery library and usage notes"
+      ],
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "0% 0%",
+        "alt": "The director working behind a cinema camera on a commercial set"
+      },
+      "category": "Studio offering",
+      "challenges": [
+        "The message is clear internally, but not on camera.",
+        "The content looks different from one post to the next.",
+        "There is an objective, but no practical creative route."
+      ],
+      "process": [
+        {
+          "title": "Listen",
+          "text": "Understand the audience, the problem and what success should mean for this brief."
+        },
+        {
+          "title": "Shape",
+          "text": "Agree the creative route, scope, production plan and review checkpoints."
+        },
+        {
+          "title": "Make",
+          "text": "Bring the concept to life through writing, direction, filming and editing."
+        },
+        {
+          "title": "Refine",
+          "text": "Review against the brief, polish the details and prepare the agreed formats."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we start without a finished brief?",
+          "answer": "Yes. Share the problem, audience and any practical constraints. The first conversation helps shape a useful brief."
+        },
+        {
+          "question": "What will the project cost?",
+          "answer": "Scope, production needs, usage and deliverables all affect the investment. A written proposal will confirm the price before work begins."
+        },
+        {
+          "question": "How long does it take?",
+          "answer": "The schedule depends on the idea and production requirements. Milestones and review dates are agreed in the proposal."
+        },
+        {
+          "question": "Can you create vertical and horizontal versions?",
+          "answer": "Yes, when those formats are included in the brief. Planning for them before the shoot gives each version a better composition."
+        }
+      ]
+    },
+    {
+      "slug": "brand-storytelling",
+      "path": "brand-storytelling",
+      "title": "Brand storytelling",
+      "headline": "Make the message human.",
+      "summary": "A point of view people can recognise and remember.",
+      "intro": "Before we decide what to film, we work out what you want someone to understand. We translate that into a narrative voice that stays consistent across campaigns and channels.",
+      "deliverables": [
+        "Audience and message workshop",
+        "Narrative territory and tone of voice",
+        "Campaign story framework",
+        "Scripts and creative examples"
+      ],
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "100% 0%",
+        "alt": "The writer developing a script at a desk"
+      },
+      "category": "Studio offering",
+      "challenges": [
+        "The message is clear internally, but not on camera.",
+        "The content looks different from one post to the next.",
+        "There is an objective, but no practical creative route."
+      ],
+      "process": [
+        {
+          "title": "Listen",
+          "text": "Understand the audience, the problem and what success should mean for this brief."
+        },
+        {
+          "title": "Shape",
+          "text": "Agree the creative route, scope, production plan and review checkpoints."
+        },
+        {
+          "title": "Make",
+          "text": "Bring the concept to life through writing, direction, filming and editing."
+        },
+        {
+          "title": "Refine",
+          "text": "Review against the brief, polish the details and prepare the agreed formats."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we start without a finished brief?",
+          "answer": "Yes. Share the problem, audience and any practical constraints. The first conversation helps shape a useful brief."
+        },
+        {
+          "question": "What will the project cost?",
+          "answer": "Scope, production needs, usage and deliverables all affect the investment. A written proposal will confirm the price before work begins."
+        },
+        {
+          "question": "How long does it take?",
+          "answer": "The schedule depends on the idea and production requirements. Milestones and review dates are agreed in the proposal."
+        },
+        {
+          "question": "Can you create vertical and horizontal versions?",
+          "answer": "Yes, when those formats are included in the brief. Planning for them before the shoot gives each version a better composition."
+        }
+      ]
+    },
+    {
+      "slug": "social-content-campaigns",
+      "path": "social-content-campaigns",
+      "title": "Social content campaigns",
+      "headline": "A campaign, not a collection.",
+      "summary": "Distinct ideas with one clear thread running through them.",
+      "intro": "A campaign can have many formats without feeling disconnected. We connect the launch story, creator moments, product details and follow-up content around one central thought.",
+      "deliverables": [
+        "Campaign concept and rollout map",
+        "Hero creative and supporting scripts",
+        "Creator and product content direction",
+        "Platform formats and handover guide"
+      ],
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "0% 100%",
+        "alt": "The director filming an amber perfume bottle"
+      },
+      "category": "Studio offering",
+      "challenges": [
+        "The message is clear internally, but not on camera.",
+        "The content looks different from one post to the next.",
+        "There is an objective, but no practical creative route."
+      ],
+      "process": [
+        {
+          "title": "Listen",
+          "text": "Understand the audience, the problem and what success should mean for this brief."
+        },
+        {
+          "title": "Shape",
+          "text": "Agree the creative route, scope, production plan and review checkpoints."
+        },
+        {
+          "title": "Make",
+          "text": "Bring the concept to life through writing, direction, filming and editing."
+        },
+        {
+          "title": "Refine",
+          "text": "Review against the brief, polish the details and prepare the agreed formats."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we start without a finished brief?",
+          "answer": "Yes. Share the problem, audience and any practical constraints. The first conversation helps shape a useful brief."
+        },
+        {
+          "question": "What will the project cost?",
+          "answer": "Scope, production needs, usage and deliverables all affect the investment. A written proposal will confirm the price before work begins."
+        },
+        {
+          "question": "How long does it take?",
+          "answer": "The schedule depends on the idea and production requirements. Milestones and review dates are agreed in the proposal."
+        },
+        {
+          "question": "Can you create vertical and horizontal versions?",
+          "answer": "Yes, when those formats are included in the brief. Planning for them before the shoot gives each version a better composition."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "noir-the-unspoken",
+      "title": "NOIR / The unspoken",
+      "category": "Brand film",
+      "brand": "NOIR",
+      "headline": "Some things do not need explaining.",
+      "intro": "A fictional fragrance campaign exploring how light, texture and a single gesture can communicate a feeling without a long explanation.",
+      "challenge": "Create a distinctive emotional world for an imaginary fragrance, using a small set and one hero product.",
+      "idea": "Treat the bottle like the main character. Warm amber light moves through glass while deep burgundy shadows create a quiet sense of anticipation.",
+      "approach": "A slow reveal, tactile close-ups and deliberate negative space make the product feel considered. Sound and pacing would carry the story between the visual details.",
+      "deliverables": [
+        "30-second hero film concept",
+        "15-second social cutdown concept",
+        "Product photography direction",
+        "Three campaign key visuals"
+      ],
+      "image": {
+        "file": "/images/portfolio-campaigns.png",
+        "position": "0% 0%",
+        "alt": "Amber perfume bottle in sculptural light"
+      },
+      "type": "Concept study",
+      "duration": "Illustrative production plan",
+      "scope": "Direction · Product film · Art direction"
+    },
+    {
+      "slug": "dawn-small-rituals",
+      "title": "DAWN / Small rituals",
+      "category": "Social media ads",
+      "brand": "DAWN",
+      "headline": "Make an ordinary moment matter.",
+      "intro": "A fictional coffee-and-homeware campaign built around the tiny pause before a busy day begins.",
+      "challenge": "Give a simple ceramic mug a warm, recognisable story rather than relying on a product list.",
+      "idea": "Follow the morning ritual: a hand reaches for the cup, steam catches the light, and the room settles into a quieter rhythm.",
+      "approach": "Natural daylight, close sound and familiar details create a gentle lifestyle world. Short edits would each start with a different sensory hook.",
+      "deliverables": [
+        "Lifestyle hero film concept",
+        "Three social hook variations",
+        "Still-life photography direction",
+        "Vertical and square layout studies"
+      ],
+      "image": {
+        "file": "/images/portfolio-campaigns.png",
+        "position": "100% 0%",
+        "alt": "Ivory coffee mug in warm morning light"
+      },
+      "type": "Concept study",
+      "duration": "Illustrative production plan",
+      "scope": "Concept · Script · Lifestyle direction"
+    },
+    {
+      "slug": "terra-go-further",
+      "title": "TERRA / Go further",
+      "category": "Creative direction",
+      "brand": "TERRA",
+      "headline": "A journey begins before the first step.",
+      "intro": "A fictional travel-film direction about making room for the unfamiliar, with a single figure against a wide landscape.",
+      "challenge": "Make the feeling of escape tangible without turning the campaign into a list of destinations.",
+      "idea": "Keep the traveller small in the frame. Let scale, colour and the sound of wind suggest possibility.",
+      "approach": "A restrained palette, wide compositions and brief human details would connect the landscape to a personal choice. The edit is designed around space and contrast.",
+      "deliverables": [
+        "Travel brand-film treatment",
+        "Location and composition references",
+        "A visual campaign language",
+        "Short-form teaser concepts"
+      ],
+      "image": {
+        "file": "/images/portfolio-campaigns.png",
+        "position": "0% 100%",
+        "alt": "A traveller standing on a dune at dusk"
+      },
+      "type": "Concept study",
+      "duration": "Illustrative production plan",
+      "scope": "Story · Direction · Visual development"
+    },
+    {
+      "slug": "pulse-tune-in",
+      "title": "PULSE / Tune in",
+      "category": "Social media ads",
+      "brand": "PULSE",
+      "headline": "Turn down the noise. Turn up the feeling.",
+      "intro": "A fictional audio-product campaign using sculptural light, chrome and a confident electric-blue world.",
+      "challenge": "Give a familiar technology product a distinct visual identity without making unsupported technical claims.",
+      "idea": "Let material and movement express the experience: precise reflections, bold forms and a quiet visual pause before the product reveal.",
+      "approach": "Studio product shots would be paired with clean graphic motion and short, intentional captions. Each cutdown is built around a single visual idea.",
+      "deliverables": [
+        "Product-ad creative treatment",
+        "Three opening-hook concepts",
+        "Campaign photography direction",
+        "Social rollout and format plan"
+      ],
+      "image": {
+        "file": "/images/portfolio-campaigns.png",
+        "position": "100% 100%",
+        "alt": "Chrome headphones on a cobalt studio set"
+      },
+      "type": "Concept study",
+      "duration": "Illustrative production plan",
+      "scope": "Product direction · Motion concept · Social"
+    },
+    {
+      "slug": "the-human-frame",
+      "title": "The human frame",
+      "category": "Personal branding",
+      "brand": "FRAME",
+      "headline": "The most interesting thing is you.",
+      "intro": "A personal-branding visual study about showing the person behind the work, using the supplied creator identity.",
+      "challenge": "Present a multidisciplinary director and writer with confidence while keeping the personality warm and approachable.",
+      "idea": "Move between the working set, the writing desk and a direct-to-camera portrait. Each environment reveals a different part of the same creative voice.",
+      "approach": "Honest expressions, purposeful tools and a consistent colour thread connect the scenes. The writing gives the subject room to sound like themselves.",
+      "deliverables": [
+        "Personal-brand film treatment",
+        "Portrait campaign direction",
+        "Three short-form story prompts",
+        "A cohesive visual identity study"
+      ],
+      "image": {
+        "file": "/images/creator-campaigns.png",
+        "position": "0% 100%",
+        "alt": "A confident creator in an electric blue portrait"
+      },
+      "type": "Concept study",
+      "duration": "Illustrative production plan",
+      "scope": "Personal brand · Portraits · Storytelling"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "start-with-the-problem",
+      "title": "Start with the problem, not the camera.",
+      "category": "Strategy",
+      "excerpt": "A better brief starts with what needs to change.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/portfolio-campaigns.png",
+        "position": "0% 0%",
+        "alt": "Amber perfume bottle in sculptural light"
+      },
+      "sections": [
+        {
+          "title": "Before the shot list",
+          "text": "Write down who the work is for, what they currently believe and what you want them to understand. A useful brief gives the creative team a decision to work toward, not simply a duration and a format."
+        },
+        {
+          "title": "Ask one better question",
+          "text": "Instead of asking for a viral video, ask what would make the right person stop and care. That question makes it easier to choose a story, a tone and a practical next step."
+        },
+        {
+          "title": "Make the decision visible",
+          "text": "Keep the objective close through the script, shoot and edit. If a beautiful shot does not help the audience understand the central idea, it may belong in another project."
+        }
+      ]
+    },
+    {
+      "slug": "a-hook-is-a-promise",
+      "title": "A hook is a promise. Keep it.",
+      "category": "Filmmaking",
+      "excerpt": "Getting attention is only the beginning of the story.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "100% 0%",
+        "alt": "The writer developing a script at a desk"
+      },
+      "sections": [
+        {
+          "title": "Open with a reason",
+          "text": "A useful opening gives the viewer a question, a feeling or a detail worth staying for. The strongest choice depends on the story and audience rather than a rule about being loud."
+        },
+        {
+          "title": "Earn the next moment",
+          "text": "The next few shots should deliver on the opening. If the hook promises an answer, the body of the film needs to move toward that answer rather than change the subject."
+        },
+        {
+          "title": "Finish the thought",
+          "text": "Close with a clear resolution. A simple next step works best when it follows naturally from what the viewer has just watched."
+        }
+      ]
+    },
+    {
+      "slug": "sound-like-yourself",
+      "title": "On camera, sound like yourself.",
+      "category": "Creators",
+      "excerpt": "Confidence often begins with simpler words.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/portfolio-campaigns.png",
+        "position": "0% 100%",
+        "alt": "A traveller standing on a dune at dusk"
+      },
+      "sections": [
+        {
+          "title": "Start with a conversation",
+          "text": "Explain the idea to one person before writing a polished script. Notice the phrases you naturally use. Those are often more believable than formal copy written to sound important."
+        },
+        {
+          "title": "Give the sentence room",
+          "text": "Shorter thoughts are easier to deliver honestly. Break a paragraph into a few connected ideas and leave space to breathe between them."
+        },
+        {
+          "title": "Choose the truthful take",
+          "text": "The smoothest performance is not always the best one. A real expression or a small pause can say more than a line delivered without a single stumble."
+        }
+      ]
+    },
+    {
+      "slug": "one-shoot-many-formats",
+      "title": "Plan one shoot for more than one screen.",
+      "category": "Strategy",
+      "excerpt": "Formats work best when they are considered before production.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "100% 100%",
+        "alt": "The filmmaker on location at dusk"
+      },
+      "sections": [
+        {
+          "title": "Decide the uses",
+          "text": "List where the content will appear and what each version needs to do. A website film and a vertical social ad may share footage while needing different openings and framing."
+        },
+        {
+          "title": "Protect the composition",
+          "text": "Build the important visual information into a frame that can support the agreed crops. Capture alternate compositions when the story needs them."
+        },
+        {
+          "title": "Edit for the platform",
+          "text": "A cutdown is more than a shorter file. Revisit the pacing, text size, audio context and call to action for each viewing situation."
+        }
+      ]
+    },
+    {
+      "slug": "writing-without-overthinking",
+      "title": "Write the rough version first.",
+      "category": "Creators",
+      "excerpt": "A blank page does not need your best sentence yet.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/creator-campaigns.png",
+        "position": "0% 100%",
+        "alt": "A confident creator in an electric blue portrait"
+      },
+      "sections": [
+        {
+          "title": "Give the idea a shape",
+          "text": "Start with a messy outline: an opening, a change and an ending. You can improve a sentence later, but it helps to know what the sentence is trying to do."
+        },
+        {
+          "title": "Read it out loud",
+          "text": "Spoken language has a different rhythm from text on a page. Read the draft naturally and notice where the meaning becomes difficult to follow."
+        },
+        {
+          "title": "Keep one central thought",
+          "text": "A short film rarely needs every detail you know. Choose the idea the viewer should remember, then make the supporting details earn their place."
+        }
+      ]
+    },
+    {
+      "slug": "light-tells-the-story",
+      "title": "Light is part of the story.",
+      "category": "Filmmaking",
+      "excerpt": "Before adding another lamp, decide what the scene should feel like.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "100% 0%",
+        "alt": "The writer developing a script at a desk"
+      },
+      "sections": [
+        {
+          "title": "Choose an emotional direction",
+          "text": "Soft window light and a hard pool of light can describe the same subject very differently. Name the feeling before choosing the equipment."
+        },
+        {
+          "title": "Watch the practical details",
+          "text": "The angle of a reflection or the texture of a surface can become a useful story detail. Test the frame with the actual objects whenever possible."
+        },
+        {
+          "title": "Build consistency",
+          "text": "Keep a simple reference for colour and contrast. It helps a sequence feel connected even when the camera moves between locations."
+        }
+      ]
+    },
+    {
+      "slug": "a-better-shot-list",
+      "title": "A shot list should solve something.",
+      "category": "Filmmaking",
+      "excerpt": "Plan the story beats before collecting camera angles.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/portfolio-campaigns.png",
+        "position": "100% 0%",
+        "alt": "Ivory coffee mug in warm morning light"
+      },
+      "sections": [
+        {
+          "title": "Find the essential moments",
+          "text": "Identify what changes in the scene and what the audience needs to see to understand it. Those moments are the backbone of the list."
+        },
+        {
+          "title": "Add useful coverage",
+          "text": "Coverage should give the edit choices without losing the scene's point of view. Include reactions and transitions that support the emotional progression."
+        },
+        {
+          "title": "Leave room to notice",
+          "text": "A plan makes it easier to recognise a better opportunity on set. Keep the intention clear and adapt the shot when a real moment deserves attention."
+        }
+      ]
+    },
+    {
+      "slug": "product-films-with-feeling",
+      "title": "A product can be a character.",
+      "category": "Strategy",
+      "excerpt": "Give the object a role beyond sitting in the frame.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "100% 100%",
+        "alt": "The filmmaker on location at dusk"
+      },
+      "sections": [
+        {
+          "title": "Find the human connection",
+          "text": "Think about when someone uses the product and what that moment means. The story may live in a small ritual rather than a list of features."
+        },
+        {
+          "title": "Choose tactile details",
+          "text": "Texture, sound and the movement of a hand can make a product feel present. Keep those details specific and connected to the idea."
+        },
+        {
+          "title": "Stay clear about claims",
+          "text": "Let the visuals express a mood while keeping factual product statements accurate. A distinctive film does not need exaggerated promises."
+        }
+      ]
+    },
+    {
+      "slug": "before-the-first-take",
+      "title": "Before the first take, make it clear.",
+      "category": "Filmmaking",
+      "excerpt": "A shared plan leaves more room for good creative decisions.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/portfolio-campaigns.png",
+        "position": "100% 100%",
+        "alt": "Chrome headphones on a cobalt studio set"
+      },
+      "sections": [
+        {
+          "title": "Agree the brief",
+          "text": "Confirm the message, audience and must-have deliverables before arriving on set. Important decisions become harder when every department is waiting for an answer."
+        },
+        {
+          "title": "Walk the sequence",
+          "text": "A short run-through reveals practical problems with space, props and transitions. It also gives the subject a chance to get comfortable."
+        },
+        {
+          "title": "Make feedback useful",
+          "text": "Connect a direction to the intention of the scene. Specific notes help a performer or crew member understand what needs to change and why."
+        }
+      ]
+    },
+    {
+      "slug": "feedback-that-moves-work",
+      "title": "Feedback that moves the work forward.",
+      "category": "Creators",
+      "excerpt": "Describe the problem before prescribing a fix.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "100% 0%",
+        "alt": "The writer developing a script at a desk"
+      },
+      "sections": [
+        {
+          "title": "Name the reaction",
+          "text": "Say where you felt confused, disconnected or engaged. That gives the creative team a useful observation to investigate."
+        },
+        {
+          "title": "Return to the objective",
+          "text": "A preference and a brief requirement are different things. Explain which one your note relates to so revisions can be prioritised."
+        },
+        {
+          "title": "Collect the decisions",
+          "text": "A consolidated round of notes helps everyone work from the same direction. Confirm what is approved as well as what needs another pass."
+        }
+      ]
+    },
+    {
+      "slug": "the-power-of-a-pause",
+      "title": "A pause can do the talking.",
+      "category": "Filmmaking",
+      "excerpt": "Pacing comes from contrast, not constant speed.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/portfolio-campaigns.png",
+        "position": "0% 0%",
+        "alt": "Amber perfume bottle in sculptural light"
+      },
+      "sections": [
+        {
+          "title": "Give the viewer a moment",
+          "text": "A detail can become more powerful when the edit lets it register. Decide which beat deserves a little space before adding the next image."
+        },
+        {
+          "title": "Use sound deliberately",
+          "text": "A shift in ambience or a quiet breath can guide attention. Listen to the scene without looking at the screen to understand its rhythm."
+        },
+        {
+          "title": "Let the story set the pace",
+          "text": "Fast cuts can bring energy, but they need something to contrast with. Match the rhythm to the emotional change you want the viewer to feel."
+        }
+      ]
+    },
+    {
+      "slug": "finding-your-creative-voice",
+      "title": "Your creative voice is a practice.",
+      "category": "Creators",
+      "excerpt": "You discover it by making decisions, then making more work.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "100% 100%",
+        "alt": "The filmmaker on location at dusk"
+      },
+      "sections": [
+        {
+          "title": "Notice what you notice",
+          "text": "Keep a small collection of observations, images and lines that stay with you. Patterns in those choices can reveal what matters to you creatively."
+        },
+        {
+          "title": "Make small experiments",
+          "text": "Try a short film with one location or a story told without dialogue. A useful constraint can make your choices more visible."
+        },
+        {
+          "title": "Review without punishment",
+          "text": "Look at what worked and choose one thing to improve next time. Progress is easier to sustain when each project is a useful lesson rather than a final verdict."
+        }
+      ]
+    },
+    {
+      "slug": "a-campaign-needs-a-thread",
+      "title": "A campaign needs a thread.",
+      "category": "Strategy",
+      "excerpt": "Different pieces should still belong to the same idea.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/portfolio-campaigns.png",
+        "position": "0% 100%",
+        "alt": "A traveller standing on a dune at dusk"
+      },
+      "sections": [
+        {
+          "title": "Name the central thought",
+          "text": "Write a sentence that describes the campaign's point of view. It should help the team recognise what belongs and what does not."
+        },
+        {
+          "title": "Give each format a job",
+          "text": "A launch film, a product detail and a creator story can serve different moments in the audience journey. Connect them without repeating the same information."
+        },
+        {
+          "title": "Build a recognisable world",
+          "text": "Tone, colour, rhythm and recurring visual details help separate pieces feel related. Consistency can leave plenty of room for variety."
+        }
+      ]
+    },
+    {
+      "slug": "directing-real-people",
+      "title": "Directing people who are not actors.",
+      "category": "Filmmaking",
+      "excerpt": "Comfort and clarity usually help more than asking for perfection.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/director-stories.png",
+        "position": "100% 0%",
+        "alt": "The writer developing a script at a desk"
+      },
+      "sections": [
+        {
+          "title": "Explain the intention",
+          "text": "Tell the person what the audience needs to understand, using ordinary language. A meaningful action is often easier to perform than a vague emotion."
+        },
+        {
+          "title": "Start without pressure",
+          "text": "Use an easy rehearsal or a simple conversation to find a natural rhythm. Keep the environment calm enough for the subject to think."
+        },
+        {
+          "title": "Offer specific direction",
+          "text": "Change one useful thing at a time. A clear note about pace, focus or intention is easier to act on than a request to be more authentic."
+        }
+      ]
+    },
+    {
+      "slug": "from-idea-to-delivery",
+      "title": "What a clear creative handover includes.",
+      "category": "Strategy",
+      "excerpt": "Finishing the edit is one part of finishing the project.",
+      "date": "Studio notes",
+      "readTime": "3 min read",
+      "author": "Echosystm Editorial",
+      "image": {
+        "file": "/images/creator-campaigns.png",
+        "position": "0% 100%",
+        "alt": "A confident creator in an electric blue portrait"
+      },
+      "sections": [
+        {
+          "title": "Confirm the agreed versions",
+          "text": "Match exports to the scope: aspect ratios, durations, captions and file types. Give each file a name someone can understand later."
+        },
+        {
+          "title": "Make usage clear",
+          "text": "Record the agreed usage terms and any asset licences that matter. Keep this information with the delivery rather than buried in a conversation."
+        },
+        {
+          "title": "Share the next step",
+          "text": "A useful handover says what is final, what has been delivered and who to contact if something needs attention. Clarity makes good work easier to use."
+        }
+      ]
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about-us/"
+    },
+    {
+      "label": "Services",
+      "href": "/solutions/"
+    },
+    {
+      "label": "Portfolio",
+      "href": "/case-studies/"
+    },
+    {
+      "label": "Journal",
+      "href": "/blogs/"
+    }
+  ],
+  "video": {
+    "eyebrow": "WATCH A STORY UNFOLD",
+    "title": "From a spark to something you feel.",
+    "description": "Writing. Direction. A thousand small decisions that make a frame matter.",
+    "youtubeId": "WhWc3b3KhnY",
+    "titleLabel": "Play sample film",
+    "caption": "Sample film: Spring — Blender Studio. Placeholder for the Echosystm showreel; not Echosystm work.",
+    "creditUrl": "https://studio.blender.org/projects/spring/pages/about/"
+  },
+  "approach": {
+    "eyebrow": "THE WAY WE WORK",
+    "title": "Good thinking.\nBeautifully made.",
+    "description": "A writer's curiosity. A director's eye. A practical plan to bring the two together.",
+    "button": "Meet the studio",
+    "steps": [
+      {
+        "title": "Find the truth",
+        "text": "Listen for the human detail that gives your story a reason to exist."
+      },
+      {
+        "title": "Shape the idea",
+        "text": "Write a clear creative route before deciding how big the production should be."
+      },
+      {
+        "title": "Make it move",
+        "text": "Direct, shoot and refine until every element belongs to the same idea."
+      }
+    ]
+  },
+  "portfolio": {
+    "eyebrow": "SELECTED CONCEPTS / CREATIVE DIRECTIONS",
+    "title": "OUR BEST\nWORKS",
+    "description": "Five fictional campaign studies. A look at the stories we could tell together.",
+    "button": "Explore the full portfolio",
+    "filters": [
+      "All",
+      "Brand film",
+      "Social media ads",
+      "Creative direction",
+      "Personal branding"
+    ],
+    "label": "CONCEPT STUDY",
+    "view": "View concept"
+  },
+  "brands": {
+    "title": "A few worlds we're imagining.",
+    "note": "Fictional concept brands used for this preview. Client logos will replace these.",
+    "names": [
+      "NOIR",
+      "DAWN",
+      "TERRA",
+      "PULSE",
+      "FRAME"
+    ]
+  },
+  "platforms": {
+    "eyebrow": "THE ECHOSYSTM ECOSYSTEM",
+    "title": "More than a single project.",
+    "description": "Three connected ways to turn a thought into something real.",
+    "items": [
+      {
+        "title": "The Creative Club",
+        "label": "FOR CREATORS",
+        "text": "A place to try an idea, get useful feedback and keep making.",
+        "href": "/creators/",
+        "button": "Find your people",
+        "word": "Make.\nShare.\nRepeat."
+      },
+      {
+        "title": "Echosystm Studio",
+        "label": "FOR BUSINESSES",
+        "text": "Writing, direction and content production built around the problem.",
+        "href": "/solutions/",
+        "button": "Explore the studio",
+        "word": "Think it.\nMake it.\nMove it."
+      },
+      {
+        "title": "Propose",
+        "label": "FOR THE NEXT BIG THING",
+        "text": "A thoughtful plan for one client, one challenge and one clear direction.",
+        "href": "/propose/",
+        "button": "Build a proposal",
+        "word": "Your idea.\nOur next\nobsession."
+      }
+    ],
+    "actionTitle": "One connected creative process.",
+    "actionText": "An idea might begin in a conversation, develop at the writing desk and find its shape on set. The same creative thread carries through every stage."
+  },
+  "results": {
+    "eyebrow": "THE WORK, IN PERSPECTIVE",
+    "title": "Small details.\nA bigger picture.",
+    "description": "A snapshot of this studio preview, not a claim of client results.",
+    "stats": [
+      {
+        "value": 5,
+        "suffix": "",
+        "label": "Concept studies",
+        "text": "Five different creative worlds to explore."
+      },
+      {
+        "value": 6,
+        "suffix": "",
+        "label": "Core disciplines",
+        "text": "From the first line to the final frame."
+      },
+      {
+        "value": 1,
+        "suffix": "",
+        "label": "Connected process",
+        "text": "A clear thread from conversation to delivery."
+      }
+    ],
+    "pills": [
+      "Story first",
+      "Human by design",
+      "Made with intention",
+      "Written to be heard",
+      "Directed with care",
+      "Built around you"
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "SPACE FOR REAL CLIENT STORIES",
+    "title": "Good work should\nleave a good feeling.",
+    "description": "Illustrative feedback cards for layout preview. These are not real client endorsements.",
+    "items": [
+      {
+        "quote": "The story felt like us. The direction made it feel bigger.",
+        "name": "Sample brand collaboration",
+        "role": "Illustrative feedback · not a real testimonial"
+      },
+      {
+        "quote": "A clear idea, a thoughtful process, and room to make something unexpected.",
+        "name": "Sample creative partnership",
+        "role": "Illustrative feedback · not a real testimonial"
+      },
+      {
+        "quote": "I came with a half idea. We left with a story worth telling.",
+        "name": "Sample creator collaboration",
+        "role": "Illustrative feedback · not a real testimonial"
+      }
+    ]
+  },
+  "journal": {
+    "eyebrow": "NOTES FROM THE STUDIO",
+    "title": "A little thinking\nbehind the making.",
+    "description": "Thoughts on storytelling, creative confidence and the craft of making.",
+    "button": "All studio notes"
+  },
+  "cta": {
+    "eyebrow": "YOUR NEXT GOOD IDEA STARTS HERE",
+    "title": "Got something\non your mind?",
+    "button": "Let's make it move",
+    "href": "/book-your-appointment/"
+  },
+  "about": {
+    "title": "A writer's curiosity.\nA director's eye.",
+    "description": "Echosystm is a creative home for people with ideas and businesses with something to say. We connect story, direction and production so the work feels like it comes from one clear point of view.",
+    "founderTitle": "The person behind\nthe perspective.",
+    "founderText": "Director. Writer. Creative collaborator. The work begins with an observation: a small human truth, an unexpected detail, a story waiting to find its shape. From the writing desk to the working set, Echosystm brings that perspective into every brief. A hands-on creative practice, with room for a few good surprises.",
+    "values": [
+      {
+        "title": "Stay curious",
+        "text": "The most useful creative question is often the one nobody has asked yet."
+      },
+      {
+        "title": "Keep it human",
+        "text": "A story should sound like a person and give someone a reason to care."
+      },
+      {
+        "title": "Make it practical",
+        "text": "A strong idea becomes stronger when the plan lets people make it well."
+      }
+    ],
+    "roles": [
+      "Writing & concept",
+      "Direction & production",
+      "Editing & finishing"
+    ],
+    "journey": [
+      {
+        "title": "A conversation",
+        "text": "Understand what the work needs to change."
+      },
+      {
+        "title": "A direction",
+        "text": "Find the central idea and the right creative world."
+      },
+      {
+        "title": "A production",
+        "text": "Bring the words, people and frames together."
+      },
+      {
+        "title": "A finished story",
+        "text": "Refine the edit and deliver the agreed versions."
+      }
+    ]
+  },
+  "careers": {
+    "title": "Good people.\nInteresting possibilities.",
+    "description": "Writers, filmmakers, editors and curious minds. There is always room for a good conversation.",
+    "note": "No confirmed vacancies are listed yet. These are collaboration interests, not advertised open roles.",
+    "roles": [
+      {
+        "title": "Writing & ideas",
+        "text": "For people who notice the story before the shot."
+      },
+      {
+        "title": "Production & cinematography",
+        "text": "For people who bring a creative plan into the real world."
+      },
+      {
+        "title": "Editing & motion",
+        "text": "For people who find the rhythm between the frames."
+      }
+    ]
+  },
+  "booking": {
+    "title": "Tell us what\nyou're imagining.",
+    "description": "A finished brief is optional. A good conversation is a useful place to start.",
+    "steps": [
+      {
+        "title": "Share the situation",
+        "text": "Tell us about the audience, the idea and what you want the work to achieve."
+      },
+      {
+        "title": "Find a direction",
+        "text": "We discuss a practical creative route and the right level of production."
+      },
+      {
+        "title": "Agree the plan",
+        "text": "Scope, deliverables, timeline and investment go into a written proposal."
+      }
+    ],
+    "notice": "This preview prepares a message on your device. It does not book an appointment or send an enquiry."
+  },
+  "footer": {
+    "headline": "Make something\nworth feeling.",
+    "contactTitle": "Start a conversation",
+    "contactNote": "Studio contact details will be added when supplied.",
+    "locationLabel": "Creative work, wherever the story takes us.",
+    "links": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About the studio",
+        "href": "/about-us/"
+      },
+      {
+        "label": "Services",
+        "href": "/solutions/"
+      },
+      {
+        "label": "Portfolio",
+        "href": "/case-studies/"
+      },
+      {
+        "label": "Studio journal",
+        "href": "/blogs/"
+      },
+      {
+        "label": "Careers & collaborations",
+        "href": "/career/"
+      },
+      {
+        "label": "Creators",
+        "href": "/creators/"
+      },
+      {
+        "label": "Propose",
+        "href": "/propose/"
+      }
+    ]
+  },
+  "legal": {
+    "privacy": [
+      {
+        "title": "About this preview",
+        "text": "This static website preview does not create accounts or store enquiry messages on a server. Its forms prepare or copy text locally on your device."
+      },
+      {
+        "title": "External content",
+        "text": "The sample film loads a YouTube player only after you choose to play it. External services apply their own privacy terms. Google Fonts may be requested by your browser for typography."
+      },
+      {
+        "title": "Messages and contact details",
+        "text": "If you copy a message and send it through another service, that service handles the communication. Studio contact and privacy-controller details must be supplied before public launch."
+      },
+      {
+        "title": "Before public launch",
+        "text": "This notice describes the current preview. The studio must review and update it if analytics, a backend, mailing lists, booking tools or other data collection are added."
+      }
+    ],
+    "terms": [
+      {
+        "title": "Preview content",
+        "text": "Campaign images, fictional brands, sample feedback and project studies are illustrative. They are not evidence of completed client commissions or measured results."
+      },
+      {
+        "title": "Working together",
+        "text": "A project begins only under separately agreed written terms covering scope, fees, schedule, revisions, usage rights and delivery. An enquiry on this website is not a booking or contract."
+      },
+      {
+        "title": "Creative materials",
+        "text": "Portfolio concepts and studio materials are presented for evaluation. Third-party media remains credited to its respective creator. Approved project usage will be defined in the project agreement."
+      },
+      {
+        "title": "Contact and publication",
+        "text": "The studio must confirm its business details and final terms before public launch. This page is a plain-language preview notice, not a completed client contract."
+      }
+    ]
+  }
+}

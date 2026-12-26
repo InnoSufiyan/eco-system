@@ -1,0 +1,1 @@
+const fs=require('fs');const p=JSON.parse(fs.readFileSync('package.json','utf8'));p.scripts.start='node scripts/preview.cjs';p.scripts.preview='node scripts/preview.cjs';p.scripts['verify:export']='node scripts/verify-export.cjs';fs.writeFileSync('package.json',JSON.stringify(p,null,2)+'\n');

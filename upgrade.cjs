@@ -1,0 +1,20 @@
+const fs=require('fs');
+const p='app/site.tsx';let s=fs.readFileSync(p,'utf8');
+s=s.replace("import type content", "import Motion from './motion';\nimport type content");
+s=s.replace('return <><a className="skip"','return <><Motion/><a className="skip"');
+s=s.replace('<h1>{d.hero.title}<br/><span>{d.hero.highlight}</span></h1>','<h1><span className="title-line"><span>{d.hero.title}</span></span><span className="title-line"><span>{d.hero.highlight}</span></span></h1>');
+const start=s.indexOf(' <div className="visual-strip"');const end=s.indexOf('<div className="hero-bottom"',start);
+s=s.slice(0,start)+` <div className="visual-strip" aria-label="Echosystm creative campaign previews">{d.visuals.hero.map((card,i)=><div className={\`float-card campaign-card campaign-\${i}\`} key={card.title}><div className="campaign-image parallax-image" style={{backgroundImage:\`url(\${d.visuals.atlas})\`,backgroundPosition:card.position}}/><div className="campaign-shade"/><span className="campaign-kicker">{card.label}</span><strong>{card.title}</strong><span className="campaign-bottom">{card.footer}<Arrow/></span>{i===2?<span className="campaign-stamp"><Aperture size={31}/></span>:null}</div>)}</div>`+s.slice(end);
+s=s.replace('<h2>{d.about.text}</h2>','<h2 className="scroll-sentence">{d.about.text.split(" ").map((word,i)=><span className="scroll-word" key={i}>{word}{" "}</span>)}</h2>');
+s=s.replace('<div className="art-grid"/>','<div className="creator-portrait parallax-image" role="img" aria-label={d.visuals.creatorAlt} style={{backgroundImage:`url(${d.visuals.atlas})`}}/><div className="art-grid"/>');
+s=s.replace('<div className="big-aperture"><Aperture strokeWidth={.65}/></div>','<div className="portrait-caption"><span>THE CREATIVE CLUB</span><strong>Start before<br/>you\'re ready.</strong></div>');
+s=s.replace('<div className="project-shape"/>','<div className="project-portrait parallax-image" role="img" aria-label={d.visuals.projects[i].alt} style={{backgroundImage:`url(${d.visuals.atlas})`,backgroundPosition:d.visuals.projects[i].position}}/><div className="project-gradient"/>');
+// Replace damaged decorative symbols inherited from the original source with safe SVG.
+s=s.replace(/(<span className="star star-one">).*?(<\/span>)/,'$1<Sparkles size={27}/>$2').replace(/(<span className="star star-two">).*?(<\/span>)/,'$1<Sparkles size={22}/>$2');
+s=s.replace('<span className="about-spark">?</span>','<span className="about-spark"><Aperture size={65}/></span>').replace('<div className="contact-spark">?</div>','<div className="contact-spark"><Aperture size={90}/></div>').replace('<b>?</b>','<b><Aperture size={35}/></b>').replace('<span>?</span> Good','<span><Sparkles size={26}/></span> Good');
+s=s.replace('play ?','play &nearr;').replace('ECHOSYSTM ?','ECHOSYSTM &nearr;').replace('WAY. ?','WAY.');
+s=s.replace(/[\x00-\x08\x0e-\x1f]/g,'');
+fs.writeFileSync(p,s);
+const d=JSON.parse(fs.readFileSync('content/site.json','utf8'));
+d.visuals={atlas:'/images/creator-campaigns.png',creatorAlt:'Echosystm creator directing in a warm studio',hero:[{label:'ECHOSYSTM ORIGINALS',title:'Your story.\nA new perspective.',footer:'CREATE SOMETHING REAL',position:'0% 0%'},{label:'THE CREATIVE CLUB',title:'Less overthinking.\nMore making.',footer:'BRING THE HALF IDEA',position:'100% 0%'},{label:'PERSONAL BRANDING',title:'Unapologetically\nyou.',footer:'YOUR VOICE. AMPLIFIED.',position:'0% 100%'},{label:'BEHIND THE IDEAS',title:'A little spark.\nA lot of possibility.',footer:'FROM IDEA TO ACTION',position:'100% 100%'}],projects:[{alt:'Cinematic creator portrait with a cinema camera',position:'0% 0%'},{alt:'Creator campaign portrait with electric blue lighting',position:'0% 100%'},{alt:'Candid creator working at an editing desk',position:'100% 100%'}]};
+fs.writeFileSync('content/site.json',JSON.stringify(d,null,2)+'\n');
